@@ -52,15 +52,4 @@ This repository contains 50 frontend projects that were developed to help develo
 <a href="https://online-quiz-48.netlify.app/">48.Online Quiz Website</a><br>
 <a href="https://dino-game-49.netlify.app/">49.Dragon Game<br>
 <a href="https://drag-drop-image.netlify.app/">50.Drag&Drop Image</a><br>
-# Installation
-To use these projects, simply clone or download the repository to your local machine:
-<p>git clone https://github.com/SudeepAcharjee/The-50-Front-end-Project.git</p>
-  
-# Usage
-Each project is contained within its own folder. To view the project, simply open the index.html file in your web browser. The CSS and JavaScript files are also included within the project folder.
-# Contributing
-If you would like to contribute to this repository, feel free to submit a pull request or open an issue. We welcome contributions from the community to make these projects even better! 
-# License
-This project is licensed under the Boost Software License 1.0  - see the <a href="https://github.com/SudeepAcharjee/The-50-Front-end-Project/blob/main/LICENSE">LICENSE </a> file for details.
-## Contributors
-<a href="https://sudeep-portfolio.netlify.app">1.Sudeep Acharjee</a>
+
